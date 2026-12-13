@@ -250,6 +250,43 @@
     if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) go(cur + (dx < 0 ? 1 : -1));
   });
 
+
+  /* ---------- карусель марок: бесшовная лента ---------- */
+  $$('.marquee__track').forEach(function (t) {
+    var items = Array.prototype.slice.call(t.children);
+    items.forEach(function (a) { var c = a.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.tabIndex = -1; t.appendChild(c); });
+  });
+
+  /* ---------- форма заявки (тот же приёмник, что у akpp-one.ru) ---------- */
+  var form = $('[data-form]');
+  if (form) {
+    var API = 'https://deltamoscow.ru/cms/api/bookings';
+    var note = $('[data-note]', form), qEl = $('[data-captcha-q]', form), capA = 0, capB = 0;
+    function newCap() { capA = 1 + Math.floor(Math.random() * 9); capB = 1 + Math.floor(Math.random() * 9); qEl.textContent = capA + ' + ' + capB + ' = ?'; }
+    function say(m, ok) { note.textContent = m; note.className = 'form__note ' + (ok ? 'ok' : 'err'); }
+    function bad(field, m) { field.classList.add('is-bad'); field.focus(); say(m, false); }
+    newCap();
+    form.addEventListener('input', function (e) { e.target.classList.remove('is-bad'); });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (form.website.value) return;
+      var name = form.name.value.trim(), phone = form.phone.value.trim();
+      if (!name) return bad(form.name, 'Укажите имя.');
+      if (phone.replace(/\D/g, '').length < 10) return bad(form.phone, 'Укажите телефон, например +7 999 123-45-67.');
+      if (parseInt(form.captcha.value, 10) !== capA + capB) { newCap(); form.captcha.value = ''; return bad(form.captcha, 'Неверный ответ в проверке. Решите новый пример.'); }
+      if (!form.consent.checked) return bad(form.consent, 'Подтвердите согласие на обработку данных.');
+      var car = form.car.value.trim(), msg = form.message.value.trim();
+      var comment = [car ? 'Авто: ' + car : '', msg, 'Страница: превью нового дизайна (GitHub)'].filter(Boolean).join('\n');
+      var btn = $('button[type=submit]', form), label = $('span', btn);
+      btn.disabled = true; label.textContent = 'Отправляем…';
+      fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ data: { site: 'akpp', name: name, phone: phone, comment: comment, consent: true, source: 'site-form', status: 'new' } }) })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); newCap(); say('Заявка отправлена. Перезвоним в течение 15 минут в рабочее время.', true); })
+        .catch(function () { say('Заявка не отправилась. Позвоните: +7 (495) 128-50-55.', false); })
+        .then(function () { btn.disabled = false; label.textContent = 'Отправить заявку'; });
+    });
+  }
+
   /* ---------- запуск ---------- */
   if (reduce) {
     setAssembly(1, 0); labels.style.opacity = 1; hint.hidden = true;

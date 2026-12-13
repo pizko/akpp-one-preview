@@ -8,7 +8,7 @@
 <meta name="description" content="Ремонт автоматических коробок, вариаторов и роботов DSG. Две мастерские в Москве, бесплатная диагностика, ежедневно 9:00–21:00.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 <link rel="preload" as="image" href="img/hybrid.webp">
 </head>
 <body>
@@ -17,10 +17,10 @@
 <header class="hdr" data-header>
   <a class="hdr__logo" href="#top" aria-label="АКПП-ONE, наверх"><img src="img/logo.png" alt="АКПП-ONE" width="172" height="51"></a>
   <nav class="hdr__nav" aria-label="Разделы">
-    <a href="#symptoms">Симптомы</a><a href="#types">Коробки</a><a href="#prices">Цены</a><a href="#steps">Как работаем</a><a href="#where">Адреса</a>
+    <a href="#services">Услуги</a><a href="#brands">Марки</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a href="#where">Контакты</a>
   </nav>
   <a class="hdr__phone" href="tel:+74951285055">+7 (495) 128-50-55<small>ежедневно 9:00–21:00</small></a>
-  <a class="pill pill--red hdr__cta" href="https://akpp-one.ru/#feedback">Записаться</a>
+  <a class="pill pill--red hdr__cta" href="#feedback">Записаться</a>
   <a class="hdr__call" href="tel:+74951285055" aria-label="Позвонить: +7 (495) 128-50-55"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a>
 </header>
 
@@ -34,7 +34,7 @@
         <h1 class="hero__title" data-title>Ремонт АКПП, вариаторов и DSG в&nbsp;Москве</h1>
         <p class="hero__lead" data-lead>Институтский проезд и Никулинская улица. Ежедневно 9:00–21:00. Первичная диагностика бесплатно.</p>
         <div class="hero__actions">
-          <a class="pill pill--red pill--lg" href="https://akpp-one.ru/#feedback" data-cta><span>Записаться на диагностику</span><i aria-hidden="true"></i></a>
+          <a class="pill pill--red pill--lg" href="#feedback" data-cta><span>Записаться на диагностику</span><i aria-hidden="true"></i></a>
           <a class="hero__tel" href="tel:+74951285055">Позвонить: +7&nbsp;(495)&nbsp;128-50-55</a>
         </div>
       </div>
@@ -68,6 +68,16 @@
   </div>
 </section>
 
+<!-- ===== Цифры ===== -->
+<section class="usp" aria-label="Коротко о сервисе">
+  <ul>
+    <li><b>15 лет</b><span>опыта в ремонте коробок</span></li>
+    <li><b>до 2 лет</b><span>гарантия на работы</span></li>
+    <li><b>0 ₽</b><span>диагностика, эвакуация по Москве при ремонте</span></li>
+    <li><b>0%</b><span>рассрочка до 12 месяцев</span></li>
+  </ul>
+</section>
+
 <!-- ===== Симптомы ===== -->
 <section class="sec" id="symptoms">
   <div class="sec__head">
@@ -84,52 +94,58 @@
   </div>
 </section>
 
-<!-- ===== Типы коробок ===== -->
-<section class="sec sec--types" id="types">
+<!-- ===== Услуги ===== -->
+<section class="sec" id="services">
   <div class="sec__head">
-    <h2>Чиним коробки всех типов</h2>
-    <p>Не знаете, какая коробка стоит на вашей машине? <a class="lnk" href="https://akpp-one.ru/marki/">Найдите марку и модель</a>.</p>
+    <h2>Ремонтируем все типы коробок передач</h2>
+    <p>Полный цикл: диагностика, ремонт и продажа. Легковые, кроссоверы и коммерческий транспорт. Не знаете, какая коробка у вас? <a class="lnk" href="https://akpp-one.ru/marki/">Найдите марку и модель</a>.</p>
   </div>
-  <ul class="types">
-    <li><a href="https://akpp-one.ru/uslugi/remont-akpp/"><b>Классический автомат</b><span>Гидроавтоматы ZF, Aisin, Jatco, Mercedes, GM: толчки, пробуксовка, переборка</span></a></li>
-    <li><a href="https://akpp-one.ru/uslugi/remont-variatorov/"><b>Вариатор CVT</b><span>Jatco, Lineartronic, Multitronic: ремень или цепь, конусы, гидроблок</span></a></li>
-    <li><a href="https://akpp-one.ru/uslugi/remont-dsg/"><b>DSG и S tronic</b><span>Сцепления, мехатроник, адаптация после ремонта</span></a></li>
-    <li><a href="https://akpp-one.ru/uslugi/remont-robotov/"><b>Роботы DCT и AMT</b><span>Hyundai/Kia DCT, PowerShift, EDC, Easytronic</span></a></li>
-    <li><a href="https://akpp-one.ru/uslugi/remont-gibridnyh-transmissiy/"><b>Гибриды и электромобили</b><span>Гибридные трансмиссии и редукторы электромобилей</span></a></li>
-    <li><a href="https://akpp-one.ru/uslugi/remont-gidroblokov/"><b>Гидроблоки и мехатроники</b><span>Ремонт отдельно от коробки, гидроблок в обмен</span></a></li>
+  <ul class="svcs">
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-akpp/"><span class="svc__img"><img src="img/svc/service1.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт АКПП</b><span class="svc__txt">Переборка гидромеханических автоматов, устранение пинков, рывков и пробуксовки.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/diagnostika-transmissiy/"><span class="svc__img"><img src="img/svc/service2.jpg" alt="" loading="lazy" decoding="async"></span><b>Диагностика трансмиссий</b><span class="svc__txt">Компьютерная и механическая диагностика — бесплатно, находим причину точно.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-dsg/"><span class="svc__img"><img src="img/svc/service3.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт ДСГ (DSG)</b><span class="svc__txt">Роботизированные коробки DSG, S-tronic: мехатроник, сцепления, адаптация.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-variatorov/"><span class="svc__img"><img src="img/svc/service4.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт вариаторов (CVT)</b><span class="svc__txt">Замена ремня/цепи, конусов, степ-моторов и масляного насоса вариатора.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-razdatok/"><span class="svc__img"><img src="img/svc/service5.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт раздаточных коробок</b><span class="svc__txt">Диагностика и ремонт раздаток полноприводных автомобилей.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-powershift/"><span class="svc__img"><img src="img/svc/service6.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт PowerShift</b><span class="svc__txt">Преселективные коробки Ford/Volvo: сцепления, мехатроник, ремонт узлов.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-robotov/"><span class="svc__img"><img src="img/svc/service7.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт роботов (РКПП)</b><span class="svc__txt">Роботизированные коробки передач: диагностика, ремонт и адаптация.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-gidrotransformatorov/"><span class="svc__img"><img src="img/svc/service8.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт гидротрансформаторов</b><span class="svc__txt">Ремонт «бублика»: замена накладок блокировки, устранение вибраций и шума.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/zamena-stsepleniya/"><span class="svc__img"><img src="img/svc/service9.jpg" alt="" loading="lazy" decoding="async"></span><b>Замена сцепления</b><span class="svc__txt">Замена сцепления на роботах, механике и преселективных коробках.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-dvuhmassovyh-mahovikov/"><span class="svc__img"><img src="img/svc/service11.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт двухмассовых маховиков</b><span class="svc__txt">Диагностика и замена двухмассового маховика, устранение вибраций.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/zamena-masla/"><span class="svc__img"><img src="img/svc/service12.jpg" alt="" loading="lazy" decoding="async"></span><b>Замена масла в АКПП</b><span class="svc__txt">Частичная и аппаратная замена жидкости с промывкой и заменой фильтра.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/promyvka-ohlazhdeniya/"><span class="svc__img"><img src="img/svc/service13.jpg" alt="" loading="lazy" decoding="async"></span><b>Промывка системы охлаждения</b><span class="svc__txt">Промывка радиатора и контура охлаждения коробки для стабильной работы.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/prodazha-kontraktnyh-akpp/"><span class="svc__img"><img src="img/svc/service14.jpg" alt="" loading="lazy" decoding="async"></span><b>Продажа контрактных АКПП</b><span class="svc__txt">Проверенные б/у и восстановленные коробки с установкой и гарантией.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/adaptatsiya-proshivka/"><span class="svc__img"><img src="img/svc/service15.jpg" alt="" loading="lazy" decoding="async"></span><b>Адаптация и прошивка ПО</b><span class="svc__txt">Адаптация коробки, обновление и прошивка программного обеспечения.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-gidroblokov/"><span class="svc__img"><img src="img/svc/pic1.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт гидроблоков</b><span class="svc__txt">Восстановление и замена соленоидов, чистка каналов, давление в норме.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-mehatronikov/"><span class="svc__img"><img src="img/svc/pic2.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт мехатроников</b><span class="svc__txt">Диагностика и ремонт блоков мехатроник роботизированных коробок.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-gibridnyh-transmissiy/"><span class="svc__img"><img src="img/hybrid.webp" alt="" loading="lazy" decoding="async"></span><b>Ремонт гибридных трансмиссий</b><span class="svc__txt">Диагностика и ремонт гибридных коробок и приводов — механическая и электрическая части.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-transmissiy-elektromobiley/"><span class="svc__img"><img src="img/svc/ev.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт трансмиссий электромобилей</b><span class="svc__txt">Ремонт редукторов, приводов и электрической части электромобилей.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/vysokovoltnye-sistemy/"><span class="svc__img"><img src="img/svc/hv.jpg" alt="" loading="lazy" decoding="async"></span><b>Высоковольтные системы</b><span class="svc__txt">Работа с высоковольтными узлами гибридов и электромобилей.</span></a></li>
+    <li><a class="svc" href="https://akpp-one.ru/uslugi/remont-razdatok-premium/"><span class="svc__img"><img src="img/svc/razdatka.jpg" alt="" loading="lazy" decoding="async"></span><b>Ремонт раздаточных коробок BMW, Mercedes-Benz, Porsche</b><span class="svc__txt">Ремонт и обслуживание раздаточных коробок премиальных внедорожников BMW, Mercedes-Benz и Porsche.</span></a></li>
   </ul>
 </section>
 
-<!-- ===== Цены ===== -->
-<section class="sec sec--dark" id="prices">
-  <div class="dark">
-    <div class="sec__head">
-      <h2>Цены на&nbsp;работы</h2>
-      <p>Это стоимость отдельных операций, а не ремонта целиком. Итоговую сумму и срок называем после диагностики, до начала работ.</p>
-    </div>
-    <div class="price">
-      <div>
-        <h3>Ремонт АКПП</h3>
-        <dl>
-          <div><dt>Диагностика АКПП</dt><dd>0 ₽</dd></div>
-          <div><dt>Снятие или установка коробки</dt><dd>4 999 ₽</dd></div>
-          <div><dt>Ремонт АКПП <small>2–3 рабочих дня, с промывкой и адаптацией</small></dt><dd>11 999 ₽</dd></div>
-          <div><dt>Ремонт гидротрансформатора</dt><dd>от 4 999 ₽</dd></div>
-          <div><dt>Ремонт гидроблока</dt><dd>от 5 999 ₽</dd></div>
-        </dl>
-        <a class="lnk lnk--light" href="https://akpp-one.ru/uslugi/remont-akpp/#stoimost-rabot">Весь прайс ремонта АКПП</a>
-      </div>
-      <div>
-        <h3>Замена масла</h3>
-        <dl>
-          <div><dt>Частичная замена <small>снятие поддона, фильтр, промывка гидравлики</small></dt><dd>2 299 ₽</dd></div>
-          <div><dt>Полная замена <small>через аппарат под давлением, фильтр, чистка поддона</small></dt><dd>3 499 ₽</dd></div>
-          <div><dt>Доливка, установка уровня</dt><dd>499 ₽</dd></div>
-        </dl>
-        <a class="lnk lnk--light" href="https://akpp-one.ru/uslugi/zamena-masla/">Подробнее о замене масла</a>
-      </div>
-    </div>
+<!-- ===== Марки ===== -->
+<section class="sec sec--brands" id="brands">
+  <div class="sec__head">
+    <h2>Ремонтируем коробки всех популярных марок</h2>
+    <p>Немецкие, японские, корейские, китайские, американские и европейские автомобили — легковые и коммерческие. Нажмите на марку, чтобы выбрать модель.</p>
   </div>
+  <div class="marquee" aria-label="Марки автомобилей, 91 марок">
+<div class="marquee__row" style="--dur:60s"><div class="marquee__track"><a class="brand" href="https://akpp-one.ru/marki/toyota/"><img src="img/brands/toyota.webp" alt="Toyota" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/renault/"><img src="img/brands/renault.webp" alt="Renault" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/cupra/"><img src="img/brands/cupra.webp" alt="Cupra" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/hongqi/"><img src="img/brands/hongqi.webp" alt="Hongqi" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/maserati/"><img src="img/brands/maserati.webp" alt="Maserati" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/seat/"><img src="img/brands/seat.webp" alt="SEAT" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/hyundai/"><img src="img/brands/hyundai.webp" alt="Hyundai" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/alfa-romeo/"><img src="img/brands/alfa-romeo.webp" alt="Alfa Romeo" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/dongfeng/"><img src="img/brands/dongfeng.webp" alt="Dongfeng" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/jeep/"><img src="img/brands/jeep.webp" alt="Jeep" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/mini/"><img src="img/brands/mini.webp" alt="MINI" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/tesla/"><img src="img/brands/tesla.webp" alt="Tesla" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/mitsubishi/"><img src="img/brands/mitsubishi.webp" alt="Mitsubishi" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/byd/"><img src="img/brands/byd.webp" alt="BYD" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/gac/"><img src="img/brands/gac.webp" alt="GAC" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/landwind/"><img src="img/brands/landwind.webp" alt="Landwind" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/proton/"><img src="img/brands/proton.webp" alt="Proton" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/audi/"><img src="img/brands/audi.webp" alt="Audi" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/peugeot/"><img src="img/brands/peugeot.webp" alt="Peugeot" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/datsun/"><img src="img/brands/datsun.webp" alt="Datsun" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/jac/"><img src="img/brands/jac.webp" alt="JAC" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/mercury/"><img src="img/brands/mercury.webp" alt="Mercury" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/subaru/"><img src="img/brands/subaru.webp" alt="Subaru" loading="lazy" decoding="async" width="132" height="66"></a></div></div>
+<div class="marquee__row" style="--dur:74s"><div class="marquee__track"><a class="brand" href="https://akpp-one.ru/marki/volkswagen/"><img src="img/brands/volkswagen.webp" alt="Volkswagen" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/acura/"><img src="img/brands/acura.webp" alt="Acura" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/dodge/"><img src="img/brands/dodge.webp" alt="Dodge" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/jaguar/"><img src="img/brands/jaguar.webp" alt="Jaguar" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/mg/"><img src="img/brands/mg.webp" alt="MG" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/suzuki/"><img src="img/brands/suzuki.webp" alt="Suzuki" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/mazda/"><img src="img/brands/mazda.webp" alt="Mazda" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/bestune/"><img src="img/brands/bestune.webp" alt="Bestune" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/fiat/"><img src="img/brands/fiat.webp" alt="Fiat" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/lancia/"><img src="img/brands/lancia.webp" alt="Lancia" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/porsche/"><img src="img/brands/porsche.webp" alt="Porsche" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/jaecoo/"><img src="img/brands/jaecoo.svg" alt="Jaecoo" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/volvo/"><img src="img/brands/volvo.webp" alt="Volvo" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/chrysler/"><img src="img/brands/chrysler.webp" alt="Chrysler" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/great-wall/"><img src="img/brands/great-wall.webp" alt="Great Wall" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/lincoln/"><img src="img/brands/lincoln.webp" alt="Lincoln" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/saab/"><img src="img/brands/saab.webp" alt="Saab" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/nissan/"><img src="img/brands/nissan.webp" alt="Nissan" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/aston-martin/"><img src="img/brands/aston-martin.webp" alt="Aston Martin" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/faw/"><img src="img/brands/faw.webp" alt="FAW" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/jetta/"><img src="img/brands/jetta.webp" alt="Jetta" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/omoda/"><img src="img/brands/omoda.webp" alt="OMODA" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/zeekr/"><img src="img/brands/zeekr.webp" alt="Zeekr" loading="lazy" decoding="async" width="132" height="66"></a></div></div>
+<div class="marquee__row" style="--dur:54s"><div class="marquee__track"><a class="brand" href="https://akpp-one.ru/marki/ford/"><img src="img/brands/ford.webp" alt="Ford" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/bentley/"><img src="img/brands/bentley.webp" alt="Bentley" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/ferrari/"><img src="img/brands/ferrari.webp" alt="Ferrari" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/lamborghini/"><img src="img/brands/lamborghini.webp" alt="Lamborghini" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/pontiac/"><img src="img/brands/pontiac.webp" alt="Pontiac" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/zotye/"><img src="img/brands/zotye.webp" alt="Zotye" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/land-rover/"><img src="img/brands/land-rover.webp" alt="Land Rover" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/chery/"><img src="img/brands/chery.webp" alt="Chery" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/gmc/"><img src="img/brands/gmc.webp" alt="GMC" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/lifan/"><img src="img/brands/lifan.webp" alt="Lifan" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/rover/"><img src="img/brands/rover.webp" alt="Rover" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/mercedes-benz/"><img src="img/brands/mercedes-benz.webp" alt="Mercedes-Benz" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/opel/"><img src="img/brands/opel.webp" alt="Opel" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/daihatsu/"><img src="img/brands/daihatsu.webp" alt="Daihatsu" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/infiniti/"><img src="img/brands/infiniti.webp" alt="Infiniti" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/mclaren/"><img src="img/brands/mclaren.webp" alt="McLaren" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/ssangyong/"><img src="img/brands/ssangyong.webp" alt="SsangYong" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/honda/"><img src="img/brands/honda.webp" alt="Honda" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/cadillac/"><img src="img/brands/cadillac.webp" alt="Cadillac" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/geely/"><img src="img/brands/geely.webp" alt="Geely" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/leapmotor/"><img src="img/brands/leapmotor.webp" alt="Leapmotor" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/ram/"><img src="img/brands/ram.webp" alt="RAM" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/tank/"><img src="img/brands/tank.svg" alt="Tank" loading="lazy" decoding="async" width="132" height="66"></a></div></div>
+<div class="marquee__row" style="--dur:68s"><div class="marquee__track"><a class="brand" href="https://akpp-one.ru/marki/lexus/"><img src="img/brands/lexus.webp" alt="Lexus" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/changan/"><img src="img/brands/changan.webp" alt="Changan" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/genesis/"><img src="img/brands/genesis.webp" alt="Genesis" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/li/"><img src="img/brands/li.webp" alt="Li" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/rolls-royce/"><img src="img/brands/rolls-royce.webp" alt="Rolls-Royce" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/bmw/"><img src="img/brands/bmw.webp" alt="BMW" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/chevrolet/"><img src="img/brands/chevrolet.webp" alt="Chevrolet" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/dacia/"><img src="img/brands/dacia.webp" alt="Dacia" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/hummer/"><img src="img/brands/hummer.webp" alt="Hummer" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/maybach/"><img src="img/brands/maybach.webp" alt="Maybach" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/smart/"><img src="img/brands/smart.webp" alt="Smart" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/kia/"><img src="img/brands/kia.webp" alt="Kia" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/alpina/"><img src="img/brands/alpina.webp" alt="Alpina" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/exeed/"><img src="img/brands/exeed.webp" alt="EXEED" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/jetour/"><img src="img/brands/jetour.webp" alt="Jetour" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/oldsmobile/"><img src="img/brands/oldsmobile.webp" alt="Oldsmobile" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/xpeng/"><img src="img/brands/xpeng.webp" alt="Xpeng" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/skoda/"><img src="img/brands/skoda.webp" alt="Skoda" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/citroen/"><img src="img/brands/citroen.webp" alt="Citroen" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/haval/"><img src="img/brands/haval.webp" alt="Haval" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/lotus/"><img src="img/brands/lotus.webp" alt="Lotus" loading="lazy" decoding="async" width="132" height="66"></a><a class="brand" href="https://akpp-one.ru/marki/saturn/"><img src="img/brands/saturn.webp" alt="Saturn" loading="lazy" decoding="async" width="132" height="66"></a></div></div>
+  </div>
+  <p class="marquee__all"><a class="lnk" href="https://akpp-one.ru/marki/">Все 91 марок списком</a></p>
+</section>
+
+<!-- ===== Почему мы ===== -->
+<section class="sec" id="why">
+  <div class="sec__head">
+    <h2>Сервис, которому доверяют коробки</h2>
+    <p>Работаем с автоматами, вариаторами, роботами, гибридами и электромобилями в двух мастерских в Москве.</p>
+  </div>
+  <ul class="why"><li><b>15 лет опыта</b><span>Отремонтировали тысячи коробок всех типов и марок.</span></li><li><b>Гарантия до 2 лет</b><span>Отвечаем за результат на все виды ремонтных работ.</span></li><li><b>Своё оборудование</b><span>Стенды для сборки и проверки коробок под давлением.</span></li><li><b>Оригинальные запчасти</b><span>Ставим проверенные комплектующие, а не «что нашлось».</span></li><li><b>Сроки от 1 дня</b><span>Распространённые запчасти держим на складе.</span></li><li><b>Рассрочка 0%</b><span>Ремонт можно разбить на срок до 12 месяцев.</span></li></ul>
 </section>
 
 <!-- ===== Как работаем ===== -->
@@ -147,22 +163,92 @@
   </ol>
 </section>
 
+<!-- ===== Цены ===== -->
+<section class="sec sec--dark" id="prices">
+  <div class="dark">
+    <div class="sec__head">
+      <h2>Цены на&nbsp;работы</h2>
+      <p>Это стоимость отдельных операций, а не ремонта целиком. Итоговую сумму и срок называем после диагностики, до начала работ.</p>
+    </div>
+    <div class="price">
+      <div>
+        <h3>Ремонт АКПП</h3>
+        <dl>
+          <div><dt>Компьютерная и механическая диагностика</dt><dd>бесплатно</dd></div>
+          <div><dt>Эвакуация по Москве <small>при ремонте у нас</small></dt><dd>бесплатно</dd></div>
+          <div><dt>Снятие или установка коробки</dt><dd>4 999 ₽</dd></div>
+          <div><dt>Ремонт АКПП <small>2–3 рабочих дня, с промывкой и адаптацией</small></dt><dd>11 999 ₽</dd></div>
+          <div><dt>Ремонт гидротрансформатора</dt><dd>от 4 999 ₽</dd></div>
+          <div><dt>Ремонт гидроблока</dt><dd>от 5 999 ₽</dd></div>
+        </dl>
+        <a class="lnk lnk--light" href="https://akpp-one.ru/uslugi/remont-akpp/#stoimost-rabot">Весь прайс ремонта АКПП</a>
+      </div>
+      <div>
+        <h3>Замена масла</h3>
+        <dl>
+          <div><dt>Частичная замена <small>снятие поддона, фильтр, промывка гидравлики</small></dt><dd>2 299 ₽</dd></div>
+          <div><dt>Полная замена <small>через аппарат под давлением, фильтр, чистка поддона</small></dt><dd>3 499 ₽</dd></div>
+          <div><dt>Доливка, установка уровня</dt><dd>499 ₽</dd></div>
+        </dl>
+        <h3 class="price__h3b">Оплата</h3>
+        <dl><div><dt>Рассрочка на ремонт</dt><dd>0% до 12 мес.</dd></div></dl>
+        <a class="lnk lnk--light" href="https://akpp-one.ru/uslugi/zamena-masla/">Подробнее о замене масла</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Вопросы ===== -->
+<section class="sec" id="faq">
+  <div class="sec__head">
+    <h2>Частые вопросы</h2>
+    <p>Не нашли ответ? Позвоните: <a class="lnk" href="tel:+74951285055">+7 (495) 128-50-55</a>, ежедневно 9:00–21:00.</p>
+  </div>
+  <div class="acc acc--one">
+    <details><summary>Сколько времени занимает ремонт?</summary><div><p>От 1 дня. Точный срок называем после бесплатной диагностики — он зависит от неисправности и наличия запчастей.</p></div></details>
+    <details><summary>Как понять, что с коробкой проблема?</summary><div><p>Пинки, рывки, задержки при переключении, пробуксовка, гул, запах гари, ошибка на панели. С любым из признаков лучше приехать на диагностику.</p></div></details>
+    <details><summary>Диагностика действительно бесплатная?</summary><div><p>Да. Компьютерная и механическая диагностика бесплатны, а при последующем ремонте эвакуация по Москве — тоже бесплатно.</p></div></details>
+    <details><summary>Какая гарантия на ремонт?</summary><div><p>Гарантия на все виды ремонтных работ — до 2 лет.</p></div></details>
+    <details><summary>Ремонтировать или менять коробку?</summary><div><p>Решаем по итогам диагностики. Часто ремонт выгоднее; если целесообразнее замена — предложим проверенную контрактную коробку с установкой.</p></div></details>
+    <details><summary>Можно ли оплатить в рассрочку?</summary><div><p>Да, рассрочка до 12 месяцев без процентов.</p></div></details>
+  </div>
+</section>
+
 <!-- ===== Адреса ===== -->
 <section class="sec" id="where">
   <div class="where">
     <div class="where__info">
-      <h2>Куда приехать</h2>
+      <h2>Оставьте заявку — перезвоним за&nbsp;15&nbsp;минут</h2>
       <p class="where__hours">Ежедневно 9:00–21:00</p>
       <ul class="addr">
         <li><b>Институтский проезд, 6с1</b><a class="lnk" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%2C%206%D1%811" target="_blank" rel="noopener">Маршрут в Яндекс Картах</a></li>
         <li><b>Никулинская улица, 33Б, стр. 1</b><a class="lnk" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9D%D0%B8%D0%BA%D1%83%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2033%D0%91%2C%20%D1%81%D1%82%D1%80.%201" target="_blank" rel="noopener">Маршрут в Яндекс Картах</a></li>
       </ul>
       <a class="where__tel" href="tel:+74951285055">+7 (495) 128-50-55</a>
-      <div class="where__actions"><a class="pill pill--red pill--lg" href="https://akpp-one.ru/#feedback"><span>Оставить заявку</span><i aria-hidden="true"></i></a></div>
-      <p class="where__note">Перезвоним в течение 15 минут в рабочее время.</p>
-    </div>
-    <div class="where__map"><iframe title="Мастерские АКПП-ONE на карте" src="https://yandex.ru/map-widget/v1/?um=constructor%3A824a267773240c163d2f68adcfd85efb67f1cf50ff3487f9bcdf4ceb7dd2890c&amp;source=constructor" loading="lazy"></iframe></div>
+          </div>
+    <div class="where__form" id="feedback">
+        <form class="form" data-form novalidate>
+          <h3>Оставить заявку</h3>
+          <p class="form__sub">Перезвоним в течение 15 минут в рабочее время (ежедневно 9:00–21:00).</p>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="field"><span>Ваше имя *</span><input type="text" name="name" autocomplete="name" required></label>
+          <label class="field"><span>Телефон *</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" required></label>
+          <label class="field"><span>Автомобиль <small>(необязательно)</small></span><input type="text" name="car" placeholder="Например, Kia Rio 2017"></label>
+          <label class="field"><span>Что случилось <small>(необязательно)</small></span><textarea name="message" rows="3"></textarea></label>
+          <div class="form__cap"><label for="cap-a">Проверка, что вы не робот: <b data-captcha-q>…</b></label><input id="cap-a" type="text" name="captcha" inputmode="numeric" autocomplete="off" required></div>
+          <label class="form__consent"><input type="checkbox" name="consent" required><span>Согласен с обработкой персональных данных: имя, телефон и указанные сведения используются только для ответа на заявку.</span></label>
+          <button class="pill pill--red pill--lg" type="submit"><span>Отправить заявку</span><i aria-hidden="true"></i></button>
+          <p class="form__note" data-note role="status"></p>
+        </form>
+      </div>
   </div>
+    <div class="where__map where__map--wide"><iframe title="Мастерские АКПП-ONE на карте" src="https://yandex.ru/map-widget/v1/?um=constructor%3A824a267773240c163d2f68adcfd85efb67f1cf50ff3487f9bcdf4ceb7dd2890c&amp;source=constructor" loading="lazy"></iframe></div>
+</section>
+
+<!-- ===== Финальный призыв ===== -->
+<section class="band">
+  <h2>Не тяните с ремонтом коробки — так дешевле</h2>
+  <a class="pill pill--white pill--lg" href="tel:+74951285055"><span>Позвонить: +7 (495) 128-50-55</span><i aria-hidden="true"></i></a>
 </section>
 </main>
 
@@ -172,6 +258,6 @@
   <nav aria-label="Сайт"><a href="https://akpp-one.ru/uslugi/">Услуги</a><a href="https://akpp-one.ru/marki/">Марки</a><a href="https://akpp-one.ru/news/">Статьи</a><a href="https://akpp-one.ru/kontakty/">Контакты</a></nav>
 </footer>
 
-<script src="app.js?v=2" defer></script>
+<script src="app.js?v=3" defer></script>
 </body>
 </html>
